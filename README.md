@@ -1,6 +1,6 @@
 
 # Dmitri Jrapach
-### Gameplay Programmer | Unreal Engine 5 | C++
+### Gameplay Programmer | Unreal Engine 5 | C++ 
 
 I'm a Gameplay Programmer focused on developing gameplay systems using Unreal Engine 5, C++ and Blueprints.
 
