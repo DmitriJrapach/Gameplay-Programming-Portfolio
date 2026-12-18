@@ -15,44 +15,24 @@ I work on personal game development projects, focusing on modular architecture, 
 - **AI:** Behavior Trees, Blackboard, AI Controllers
 - **Tools:** Git, GitHub, Visual Studio, JetBrains Rider, Trello
 
-## Projects
+## Featured Projects
 
-### Caos de Historias
-**Unreal Engine 5.5 | C++ | Blueprints**
+### [Caos de Historias](projects/caos-de-historias.md)
+**Unreal Engine 5.5.4 | C++ | Blueprints**
 
-Third-person Hack & Slash / ARPG project.
+Third-person Hack & Slash / ARPG currently in development.
 
-Currently developing modular gameplay systems, including:
+Modular gameplay systems, combat mechanics and enemy AI.
 
-- Character movement and stamina systems.
-- Combat mechanics, blocking and dodge.
-- Modular C++ gameplay components.
-- Enemy AI using Behavior Trees and Blackboard.
-- Melee and ranged enemy behaviors.
-- Enemy attack, retreat and recovery mechanics.
-- Gameplay debugging and iterative testing.
+[Technical Details](projects/caos-de-historias.md) | [Gameplay Videos](https://www.youtube.com/@kurg66)
 
-**Gameplay videos:** [YouTube Channel](https://www.youtube.com/@kurg66)
-
-### Unreal Engine 5 C++ Platformer
+### [Unreal Engine 5 C++ Platformer](projects/unreal-platformer.md)
 **Unreal Engine 5 | C++ | Blueprints**
 
-Personal gameplay prototype featuring:
+Completed gameplay prototype featuring character movement, platforming mechanics, collectibles, respawn systems and level progression.
 
-- Character controller and movement mechanics.
-- Platforming systems.
-- Collectibles and respawn mechanics.
-- Win conditions and game state logic.
-- Level transitions and progression.
-- UI menus and HUD.
+[Technical Details](projects/unreal-platformer.md) | [Gameplay Videos](https://www.youtube.com/@kurg66)
 
-**Gameplay demo:** [YouTube Channel](https://www.youtube.com/@kurg66)
-
-## Links
-
-- [YouTube – Gameplay Demonstrations](https://www.youtube.com/@kurg66)
-- [GitHub Profile](https://github.com/DmitriJrapach)
-- [LinkedIn](https://www.linkedin.com/in/dmitri-jrapach-86272a28/)
 
 ---
 
