@@ -17,22 +17,23 @@ I work on personal game development projects, focusing on modular architecture, 
 
 ## Featured Projects
 
-### [Caos de Historias](projects/caos-de-historias.md)
-**Unreal Engine 5.5.4 | C++ | Blueprints**
+Caos de Historias
+
+Unreal Engine 5.5.4 | C++ | Blueprints
 
 Third-person Hack & Slash / ARPG currently in development.
 
 Modular gameplay systems, combat mechanics and enemy AI.
 
-[Technical Details](projects/caos-de-historias.md) | [Gameplay Videos](https://www.youtube.com/@kurg66)
+Technical Details | Gameplay Demo – Phase 1 | Gameplay Demo – In-Game Test
 
-### [Unreal Engine 5 C++ Platformer](projects/unreal-platformer.md)
-**Unreal Engine 5 | C++ | Blueprints**
+Unreal Engine 5 C++ Platformer
+
+Unreal Engine 5 | C++ | Blueprints
 
 Completed gameplay prototype featuring character movement, platforming mechanics, collectibles, respawn systems and level progression.
 
-[Technical Details](projects/unreal-platformer.md) | [Gameplay Videos](https://www.youtube.com/@kurg66)
-
+Technical Details | Gameplay Demo
 
 ---
 
